@@ -3,9 +3,9 @@
 
 - 🌱 I’m currently learning **DSA, Web development**
 
-- 💬 Ask me about **C++, DSA, HTML, CSS, JAVASCRIPT, REACTJS**
+- 💬 Ask me about **C++, DSA, HTML, CSS, JAVASCRIPT, REACTJS, Python**
 
-- 📫 How to reach me **deepagpta81463@gmail.com**
+- 📫 How to reach me **deepagupta81463@gmail.com**
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/deepa-gupta-421a43238/](https://www.linkedin.com/in/deepa-gupta-421a43238/)
 
