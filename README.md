@@ -7,11 +7,11 @@
 
 - 📫 How to reach me **deepagupta81463@gmail.com**
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/deepa-gupta-421a43238/](linkedin.com/in/deepa-gupta-421a43238)
+- 📄 Know about my experiences [linkedin.com/in/deepa-gupta-421a43238/](linkedin.com/in/deepa-gupta-421a43238/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/deepa-gupta-421a43238/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/deepa-gupta-421a43238/" height="30" width="40" /></a>
+<a href="linkedin.com/in/deepa-gupta-421a43238/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/deepa-gupta-421a43238/" height="30" width="40" /></a>
 <a href="https://www.hackerrank.com/@deepagupta81463" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@deepagupta81463" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/_deepagupta123" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="_deepagupta123" height="30" width="40" /></a>
 </p>
