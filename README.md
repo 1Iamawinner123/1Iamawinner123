@@ -7,7 +7,7 @@
 
 - 📫 How to reach me **deepagupta81463@gmail.com**
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/deepa-gupta-421a43238/](https://www.linkedin.com/in/deepa-gupta-421a43238/)
+- 📄 Know about my experiences [https://www.linkedin.com/in/deepa-gupta-421a43238/](linkedin.com/in/deepa-gupta-421a43238)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
